@@ -85,19 +85,19 @@
                             JavaScript (JS) is the programming language that brings websites to life. While HTML provides structure and CSS handles styling, JavaScript adds <strong>interactivity and dynamic behavior</strong>. Every time you click a button that opens a menu, submit a form, or see content update without a page reload, JavaScript is doing the work behind the scenes.
                         </p>
                         <p class="conclusion-text">
-                            For localization professionals, understanding JavaScript matters because JS is how content that depends on user interaction is loaded dynamically on the page. Plus, in builds in which translatable strings haven't been properly externalized, a great deal of content that needs to be translated&mdash;such as error messages, button labels, quiz feedback, and dynamically loaded content&mdash;may actually live inside JavaScript files. If you only translate the HTML, you'll miss a significant portion of what users actually see and interact with.
+                            For localization professionals, understanding JavaScript matters because JS is how content that depends on user interaction is loaded dynamically on the page. Plus, in builds in which translatable strings haven't been properly externalized, a great deal of content that needs to be translated–such as error messages, button labels, quiz feedback, and dynamically loaded content–may actually live inside JavaScript files. If you only translate the HTML, you'll miss a significant portion of what users actually see and interact with.
                         </p>
 
                         <div class="info-box">
                             <div class="info-box-title">Common JavaScript Elements</div>
                             <div class="info-box-content">
-                                <strong>Variables</strong> &mdash; Named containers that store data. Think of them like labeled boxes. For example, <code>let greeting = "Hello";</code> stores the text "Hello" in a variable called <code>greeting</code>.
+                                <strong>Variables</strong> – Named containers that store data. Think of them like labeled boxes. For example, <code>let greeting = "Hello";</code> stores the text "Hello" in a variable called <code>greeting</code>.
                                 <br><br>
-                                <strong>Functions</strong> &mdash; Reusable blocks of code that perform a specific task. For example, a function called <code>showWelcomeMessage()</code> might display a greeting to the user in their language.
+                                <strong>Functions</strong> – Reusable blocks of code that perform a specific task. For example, a function called <code>showWelcomeMessage()</code> might display a greeting to the user in their language.
                                 <br><br>
-                                <strong>Control Structures</strong> &mdash; JavaScript uses conditional statements and loops to control the flow of the program. For example, an <code>if</code> statement might check the user's language preference and load the appropriate content.
+                                <strong>Control Structures</strong> – JavaScript uses conditional statements and loops to control the flow of the program. For example, an <code>if</code> statement might check the user's language preference and load the appropriate content.
                                 <br><br>
-                                <strong>Error Handling</strong> &mdash; JavaScript can catch and handle errors gracefully, which is important for providing a good user experience. For example, if a translation file fails to load, JavaScript can display a fallback message instead of leaving the user with a broken page.
+                                <strong>Error Handling</strong> – JavaScript can catch and handle errors gracefully, which is important for providing a good user experience. For example, if a translation file fails to load, JavaScript can display a fallback message instead of leaving the user with a broken page.
                             </div>
                         </div>
                     </div>
@@ -115,19 +115,19 @@
                         <div class="info-box">
                             <div class="info-box-title">Common JSON Elements</div>
                             <div class="info-box-content">
-                                <strong>Keys</strong> &mdash; Labels that identify each piece of data, always enclosed in double quotes. Example: <code>"pageTitle"</code>. These labels are generally not translated, as they serve as identifiers for the application to retrieve the correct content.
+                                <strong>Keys</strong> – Labels that identify each piece of data, always enclosed in double quotes. Example: <code>"pageTitle"</code>. These labels are generally not translated, as they serve as identifiers for the application to retrieve the correct content.
                                 <br><br>
-                                <strong>Values</strong> &mdash; The actual data associated with a key. Values can be text strings, numbers, booleans (<code>true</code>/<code>false</code>), or more complex structures. Example: <code>"Welcome to our site"</code>. Text strings are the most common type of content that gets translated in localization projects, ensuring that users can navigate a site in their preferred language.
+                                <strong>Values</strong> – The actual data associated with a key. Values can be text strings, numbers, booleans (<code>true</code>/<code>false</code>), or more complex structures. Example: <code>"Welcome to our site"</code>. Text strings are the most common type of content that gets translated in localization projects, ensuring that users can navigate a site in their preferred language.
                                 <br><br>
-                                <strong>Objects</strong> &mdash; Collections of key-value pairs wrapped in curly braces <code>{ }</code>. Objects let you group related data together.
+                                <strong>Objects</strong> – Collections of key-value pairs wrapped in curly braces <code>{ }</code>. Objects let you group related data together.
                                 <br><br>
-                                <strong>Arrays</strong> &mdash; Ordered lists of values wrapped in square brackets <code>[ ]</code>. Useful for storing lists of items like menu options or quiz answers.
+                                <strong>Arrays</strong> – Ordered lists of values wrapped in square brackets <code>[ ]</code>. Useful for storing lists of items like menu options or quiz answers.
                             </div>
                         </div>
 
                         <h3 style="color: var(--dark-blue); margin: 2rem 0 1rem 0; font-size: 1.25rem;">A Simple JSON Example</h3>
                         <p class="regular-text" style="margin-bottom: 1.5rem;">
-                            Here's what a JSON file storing translatable content might look like. Notice how keys stay the same across languages while only the values change&mdash;this is the foundation of JSON-based localization. Also notice how each opening bracket must have an associated closing bracket.
+                            Here's what a JSON file storing translatable content might look like. Notice how keys stay the same across languages while only the values change–this is the foundation of JSON-based localization. Also notice how each opening bracket must have an associated closing bracket.
                         </p>
 
                         <div class="code-example-wrapper">
@@ -190,7 +190,7 @@
                             <div class="tip-box-content">
                                 <strong>Refactoring</strong> means restructuring existing code to improve its organization without changing what it does. The webpage still looks and behaves exactly the same, but the underlying code is cleaner and easier to maintain.
                                 <br><br>
-                                Refactoring is one of the great advantages of working with code. You can start a project with a solid foundation, and then build upon it as your needs evolve. The Terminology Webpage started as a straightforward bilingual project. Now we're refactoring it to follow the best practice of externalized strings&mdash;making it easier to add new languages, update content, and collaborate with translators who may not be comfortable editing code files directly.
+                                Refactoring is one of the great advantages of working with code. You can start a project with a solid foundation, and then build upon it as your needs evolve. The Terminology Webpage started as a straightforward bilingual project. Now we're refactoring it to follow the best practice of externalized strings–making it easier to add new languages, update content, and collaborate with translators who may not be comfortable editing code files directly.
                             </div>
                         </div>
                     </div>
@@ -202,7 +202,7 @@
                             The Problem: Embedded Strings
                         </h2>
                         <p class="intro-text">
-                            Remember the <code>terminology-quiz_en-US.js</code> file from the original Terminology Webpage project? In that file, all of the translatable strings&mdash;quiz questions, feedback messages, correct and incorrect responses&mdash;were embedded directly in the JavaScript code.
+                            Remember the <code>terminology-quiz_en-US.js</code> file from the original Terminology Webpage project? In that file, all of the translatable strings–quiz questions, feedback messages, correct and incorrect responses–were embedded directly in the JavaScript code.
                         </p>
 
                         <h3 style="color: var(--dark-blue); margin: 2rem 0 1rem 0; font-size: 1.25rem;">Original Approach: Strings Inside JavaScript</h3>
@@ -243,10 +243,10 @@ q2: {
                                     <div class="result-content">
                                         <p><strong>This approach creates several problems for localization:</strong></p>
                                         <ul>
-                                            <li><strong>Code duplication</strong> &mdash; To add Spanish, you had to duplicate the entire JavaScript file as <code>terminology-quiz_es-MX.js</code>, copying all the application logic along with the translatable text.</li>
-                                            <li><strong>Maintenance burden</strong> &mdash; If you need to fix a bug in the quiz logic, you now have to update it in every language file separately.</li>
-                                            <li><strong>Translator friction</strong> &mdash; Translators need to work inside code files, increasing the risk of accidentally breaking the application.</li>
-                                            <li><strong>Scaling difficulty</strong> &mdash; Adding a third or fourth language means duplicating the entire file again each time.</li>
+                                            <li><strong>Code duplication</strong> – To add Spanish, you had to duplicate the entire JavaScript file as <code>terminology-quiz_es-MX.js</code>, copying all the application logic along with the translatable text.</li>
+                                            <li><strong>Maintenance burden</strong> – If you need to fix a bug in the quiz logic, you now have to update it in every language file separately.</li>
+                                            <li><strong>Translator friction</strong> – Translators need to work inside code files, increasing the risk of accidentally breaking the application.</li>
+                                            <li><strong>Scaling difficulty</strong> – Adding a third or fourth language means duplicating the entire file again each time.</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -261,7 +261,7 @@ q2: {
                             The Solution: Externalized Strings in JSON
                         </h2>
                         <p class="intro-text">
-                            In the refactored version, the translatable strings have been moved out of the JavaScript file and into separate JSON files&mdash;one for each language. The JavaScript file now contains only the application logic that the translator does not need to touch and dynamically loads the appropriate JSON file based on the user's selected language.
+                            In the refactored version, the translatable strings have been moved out of the JavaScript file and into separate JSON files–one for each language. The JavaScript file now contains only the application logic that the translator does not need to touch and dynamically loads the appropriate JSON file based on the user's selected language.
                         </p>
 
                         <h3 style="color: var(--dark-blue); margin: 2rem 0 1rem 0; font-size: 1.25rem;">Refactored Approach: JSON Data Files + Shared Logic</h3>
@@ -352,28 +352,28 @@ function checkAnswer(questionId, selectedAnswer) {
                         <div class="resource-box" style="margin-bottom: 2rem;">
                             <h3 class="resource-title">Original Repository</h3>
                             <p class="resource-content">
-                                <a href="https://github.com/locessentials/loc801-term-webpage-project" target="_blank" rel="noopener noreferrer" class="inline-link">github.com/locessentials/loc801-term-webpage-project</a> &mdash; The version you worked with in Topic 3, with embedded translatable strings in the JavaScript files.
+                                <a href="https://github.com/locessentials/loc801-term-webpage-project" target="_blank" rel="noopener noreferrer" class="inline-link">github.com/locessentials/loc801-term-webpage-project</a> – The version you worked with in Topic 3, with embedded translatable strings in the JavaScript files.
                             </p>
                         </div>
 
                         <div class="resource-box" style="margin-bottom: 2rem;">
                             <h3 class="resource-title">Refactored Repository</h3>
                             <p class="resource-content">
-                                <a href="https://github.com/locessentials/loc801-term-webpage-refactored" target="_blank" rel="noopener noreferrer" class="inline-link">github.com/locessentials/loc801-term-webpage-refactored</a> &mdash; The improved version with externalized translatable strings in JSON files.
+                                <a href="https://github.com/locessentials/loc801-term-webpage-refactored" target="_blank" rel="noopener noreferrer" class="inline-link">github.com/locessentials/loc801-term-webpage-refactored</a> – The improved version with externalized translatable strings in JSON files.
                             </p>
                         </div>
 
                         <div class="resource-box">
                             <h3 class="resource-title">See the Changes in Detail</h3>
                             <p class="resource-content">
-                                Observe exactly what changed between the original and refactored versions in <a href="https://github.com/locessentials/loc801-term-webpage-refactored/commit/f2ca340e3ed5ba7ff5c6ae0dfb6f19c442a8b959" target="_blank" rel="noopener noreferrer" class="inline-link">Commit f2ca340</a>. This commit view highlights every addition, deletion, and modification&mdash;making it a valuable exercise in understanding how refactoring works in practice.
+                                Observe exactly what changed between the original and refactored versions in <a href="https://github.com/locessentials/loc801-term-webpage-refactored/commit/f2ca340e3ed5ba7ff5c6ae0dfb6f19c442a8b959" target="_blank" rel="noopener noreferrer" class="inline-link">Commit f2ca340</a>. This commit view highlights every addition, deletion, and modification–making it a valuable exercise in understanding how refactoring works in practice.
                             </p>
                         </div>
 
                         <div class="tip-box">
                             <div class="tip-box-title">💡 What's New in the Refactored Repo</div>
                             <div class="tip-box-content">
-                                In the updated repository, you'll also find a new English page for the "Getting Started with Terminology Management" article that was linked in the original version. This additional page was added in response to a request to localize that content as part of the project&mdash;a realistic scenario you'll encounter in professional localization work, where project scope evolves over time.
+                                In the updated repository, you'll also find a new English page for the "Getting Started with Terminology Management" article that was linked in the original version. This additional page was added in response to a request to localize that content as part of the project–a realistic scenario you'll encounter in professional localization work, where project scope evolves over time.
                             </div>
                         </div>
                     </div>
@@ -472,8 +472,8 @@ function checkAnswer(questionId, selectedAnswer) {
                         <div class="resource-box" style="margin-bottom: 2rem;">
                             <h3 class="resource-title">Text-Based Tutorials</h3>
                             <ul class="resource-list">
-                                <li><a href="https://www.w3schools.com/js/default.asp" target="_blank" rel="noopener noreferrer" class="inline-link">JavaScript Tutorial from W3Schools</a> &mdash; A comprehensive, beginner-friendly walkthrough of JavaScript fundamentals</li>
-                                <li><a href="https://www.w3schools.com/js/js_json.asp" target="_blank" rel="noopener noreferrer" class="inline-link">JavaScript JSON from W3Schools</a> &mdash; Focused coverage of JSON syntax and how JavaScript works with JSON data</li>
+                                <li><a href="https://www.w3schools.com/js/default.asp" target="_blank" rel="noopener noreferrer" class="inline-link">JavaScript Tutorial from W3Schools</a> – A comprehensive, beginner-friendly walkthrough of JavaScript fundamentals</li>
+                                <li><a href="https://www.w3schools.com/js/js_json.asp" target="_blank" rel="noopener noreferrer" class="inline-link">JavaScript JSON from W3Schools</a> – Focused coverage of JSON syntax and how JavaScript works with JSON data</li>
                             </ul>
                         </div>
 
