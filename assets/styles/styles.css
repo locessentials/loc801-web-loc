@@ -427,21 +427,17 @@ header {
 .tip-box-content {
     color: var(--text-medium);
     line-height: 1.7;
+    margin-bottom: 1rem;
 }
+
+.tip-box-content:last-child {
+    margin-bottom: 0;
+}
+
 
 .tip-box h2 {
     margin-top: 0;
     margin-bottom: 0.5rem;
-}
-
-.tip-box p {
-    margin-top: 0;
-    margin-bottom: 0;
-}
-
-.tip-box p:last-child {
-    margin-top: 0;
-    margin-bottom: 0;
 }
 
 /* Navigation */
