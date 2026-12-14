@@ -750,7 +750,6 @@ header {
 .step-content {
     color: var(--text-medium);
     line-height: 1.7;
-    margin-bottom: 0.75rem;
     grid-column: 2;
 }
 
@@ -758,7 +757,7 @@ header {
     color: var(--text-medium);
     line-height: 1.7;
     grid-column: 2;
-    margin-bottom: 0;
+    margin-bottom: 0.75rem;
 }
 
 
