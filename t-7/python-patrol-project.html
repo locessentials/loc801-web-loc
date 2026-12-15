@@ -210,6 +210,7 @@
                                     <li>Set <code>og:locale</code> to <code>es_US</code> and <code>og:url</code> to <code>inicio.html</code></li>
                                     <li>Move <code>class="active"</code> to the Español link in the language switcher</li>
                                     <li>Update the JS string placeholder in <code>PythonPatrol-base.js</code> with your translation</li>
+                                    <li>Insert the translation of any element identified in the "What to Translate" section that was not included in the content processed by the CAT tool</li>
                                 </ul>
                             </div>
                         </div>
@@ -221,7 +222,7 @@
                             Part 3: Localize External Links
                         </h2>
                         <p class="intro-text">
-                            A localized page shouldn't send Spanish-speaking users to English-only resources if better options exist. For each external link in <code>index.html</code>, check whether a Spanish-language equivalent page is available.
+                            A localized page shouldn't send Spanish-speaking users to English-only resources if better options exist. For each external link in <code>index.html</code>, check whether a Spanish-language equivalent page is available or whether you can replace links without equivalents with a new link elsewhere in the text.
                         </p>
 
                         <div class="resource-box">
@@ -278,6 +279,9 @@
                             <div>
                                 <p class="step-content">
                                     Confirm that the language switcher in the header links correctly between your English and Spanish pages in both directions.
+                                </p>
+                                <p class="step-content" style="margin-top: 1rem;">
+                                    If it doesn't work, check that the <code>class="active"</code> has been applied to the Spanish link in the language switcher.
                                 </p>
                             </div>
                         </div>
