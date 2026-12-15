@@ -328,7 +328,7 @@
         "title": "Orientación en la localización de sitios web",
         "pages": [
           {
-            "label": "Tema 1 - Introducción",
+            "label": "Tema 1 – Introducción",
             "url": "/t-1/tema-1-intro.html"
           },
           {
@@ -344,7 +344,7 @@
             "url": "/t-1/ergonomía-cultural.html"
           },
           {
-            "label": "Tema 1 - Conclusión",
+            "label": "Tema 1 – Conclusión",
             "url": "/t-1/tema-1-conclusión.html"
           }
         ]
@@ -354,7 +354,7 @@
         "title": "Traducibles de sitios web y flujos de trabajo de la localización",
         "pages": [
           {
-            "label": "Tema 2 - Introducción",
+            "label": "Tema 2 – Introducción",
             "url": "/t-2/tema-2-intro.html"
           },
           {
@@ -370,7 +370,7 @@
             "url": "/t-2/configuración-github.html"
           },
           {
-            "label": "Tema 2 - Conclusión",
+            "label": "Tema 2 – Conclusión",
             "url": "/t-2/tema-2-conclusión.html"
           }
         ]
@@ -380,7 +380,7 @@
         "title": "HTML y Visual Studio Code",
         "pages": [
           {
-            "label": "Tema 3 - Introducción",
+            "label": "Tema 3 – Introducción",
             "url": "/t-3/tema-3-intro.html"
           },
           {
@@ -396,7 +396,7 @@
             "url": "/t-3/proyecto-página-terminología.html"
           },
           {
-            "label": "Tema 3 - Conclusión",
+            "label": "Tema 3 – Conclusión",
             "url": "/t-3/tema-3-conclusión.html"
           }
         ]
@@ -406,7 +406,7 @@
         "title": "JavaScript, JSON y CSS",
         "pages": [
           {
-            "label": "Tema 4 - Introducción",
+            "label": "Tema 4 – Introducción",
             "url": "/t-4/tema-4-intro.html"
           },
           {
@@ -422,7 +422,7 @@
             "url": "/t-4/proyecto-loccompetencies.html"
           },
           {
-            "label": "Tema 4 - Conclusión",
+            "label": "Tema 4 – Conclusión",
             "url": "/t-4/tema-4-conclusión.html"
           }
         ]
@@ -432,7 +432,7 @@
         "title": "SEO tradicional, palabras clave y visibilidad en LLMs",
         "pages": [
           {
-            "label": "Tema 5 - Introducción",
+            "label": "Tema 5 – Introducción",
             "url": "/t-5/tema-5-intro.html"
           },
           {
@@ -452,7 +452,7 @@
             "url": "/t-5/proyecto-blog-wordpress.html"
           },
           {
-            "label": "Tema 5 - Conclusión",
+            "label": "Tema 5 – Conclusión",
             "url": "/t-5/tema-5-conclusión.html"
           }
         ]
@@ -462,7 +462,7 @@
         "title": "Selección de tu traductor",
         "pages": [
           {
-            "label": "Tema 6 - Introducción",
+            "label": "Tema 6 – Introducción",
             "url": "/t-6/tema-6-intro.html"
           },
           {
@@ -482,7 +482,7 @@
             "url": "/t-6/selección-de-proveedor.html"
           },
           {
-            "label": "Tema 6 - Conclusión",
+            "label": "Tema 6 – Conclusión",
             "url": "/t-6/tema-6-conclusión.html"
           }
         ]
@@ -492,7 +492,7 @@
         "title": "Opciones de tecnología de traducción",
         "pages": [
           {
-            "label": "Tema 7 - Introducción",
+            "label": "Tema 7 – Introducción",
             "url": "/t-7/tema-7-intro.html"
           },
           {
@@ -500,7 +500,7 @@
             "url": "/t-7/foro-segmentación.html"
           },
           {
-            "label": "Scorecard - Tecnología TAC",
+            "label": "Scorecard – Tecnología TAC",
             "url": "/t-7/scorecard-tecnología.html"
           },
           {
@@ -508,7 +508,7 @@
             "url": "/t-7/proyecto-python-patrol.html"
           },
           {
-            "label": "Tema 7 - Conclusión",
+            "label": "Tema 7 – Conclusión",
             "url": "/t-7/tema-7-conclusión.html"
           }
         ]
@@ -518,7 +518,7 @@
         "title": "CMS multilingüe y WordPress",
         "pages": [
           {
-            "label": "Tema 8 - Introducción",
+            "label": "Tema 8 – Introducción",
             "url": "/t-8/tema-8-intro.html"
           },
           {
@@ -526,7 +526,7 @@
             "url": "/t-8/cms-y-wordpress.html"
           },
           {
-            "label": "Cotización - Proyecto en un CMS",
+            "label": "Cotización – Proyecto en un CMS",
             "url": "/t-8/cotización-proyecto-cms.html"
           },
           {
@@ -534,7 +534,7 @@
             "url": "/t-8/ejemplo-cotización-cms.html"
           },
           {
-            "label": "Tema 8 - Conclusión",
+            "label": "Tema 8 – Conclusión",
             "url": "/t-8/tema-8-conclusión.html"
           }
         ]
@@ -544,7 +544,7 @@
         "title": "Trabajar con desarrolladores y LQA",
         "pages": [
           {
-            "label": "Tema 9 - Introducción",
+            "label": "Tema 9 – Introducción",
             "url": "/t-9/tema-9-intro.html"
           },
           {
@@ -564,7 +564,7 @@
             "url": "/t-9/foro-tu-proyecto-de-calidad.html"
           },
           {
-            "label": "Tema 9 - Conclusión",
+            "label": "Tema 9 – Conclusión",
             "url": "/t-9/tema-9-conclusión.html"
           }
         ]
@@ -574,7 +574,7 @@
         "title": "Conclusiones y proyecto final",
         "pages": [
           {
-            "label": "Tema 10 - Introducción",
+            "label": "Tema 10 – Introducción",
             "url": "/t-10/tema-10-intro.html"
           },
           {
@@ -590,7 +590,7 @@
             "url": "/t-10/proyecto-portafolio.html"
           },
           {
-            "label": "Tema 10 - Conclusión",
+            "label": "Tema 10 – Conclusión",
             "url": "/t-10/tema-10-conclusión.html"
           }
         ]
