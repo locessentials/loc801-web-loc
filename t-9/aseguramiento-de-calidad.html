@@ -97,7 +97,7 @@
                             ¿Qué es el aseguramiento de calidad en localización?
                         </h2>
                         <p class="intro-text">
-                            El <strong>aseguramiento de calidad en localización (LQA, por sus siglas en inglés)</strong> es el proceso de revisión estructurado que verifica que un producto localizado funcione correctamente en el idioma y la variante regional de destino. Va mucho más allá de comprobar si la traducción suena natural. El aseguramiento de calidad pregunta si toda la experiencia localizada está completa, funcional, visible para los buscadores y accesible para todas las personas.
+                            El <strong>aseguramiento de calidad en localización (o LQA para <em>localization quality assurance</em> en inglés)</strong> es el proceso de revisión estructurado que verifica que un producto localizado funcione correctamente en el idioma y la variante regional de destino. Va mucho más allá de comprobar si la traducción suena natural. El aseguramiento de calidad pregunta si toda la experiencia localizada está completa, funcional, visible para los buscadores y accesible para todas las personas.
                         </p>
                         <p class="regular-text">
                             En la <strong>localización de sitios web</strong>, el aseguramiento de calidad implica revisar no solo el contenido principal, sino cada fragmento de texto que el sitio muestra: menús, mensajes de error, títulos en la pestaña del navegador, textos alternativos de imágenes y campos de formularios, además del código subyacente que controla el diseño, el comportamiento y los metadatos. Una cadena omitida en un archivo JSON, una referencia de clase CSS rota en una página traducida, o una metadescripción que quedó en el idioma de origen son fallos de aseguramiento de calidad, aunque la traducción en sí sea impecable.
@@ -110,25 +110,11 @@
                         </p>
                     </div>
 
-                    <!-- Por qué el aseguramiento de calidad es su propia disciplina -->
-                    <div class="content-section">
-                        <h2 class="section-title">
-                            <span class="section-icon">⚙️</span>
-                            Por qué el aseguramiento de calidad es su propia disciplina
-                        </h2>
-                        <p class="intro-text">
-                            A veces el aseguramiento de calidad se trata como una revisión final de pruebas: alguien da una última lectura al trabajo antes de publicarlo. Eso no es LQA. Es un paso útil, pero solo detecta errores lingüísticos que un lector o lectora notaría al leer. No encontrará una cadena faltante en un menú de navegación que se genera dinámicamente desde un archivo JSON. No detectará una función JavaScript rota que impide que un formulario se envíe. No dirá si la página localizada está siendo indexada por los buscadores con las señales de idioma correctas.
-                        </p>
-                        <p class="conclusion-text">
-                            Un LQA genuino requiere conocer cómo está construido el sitio, como qué contenido vive en qué archivos, qué comportamientos controla JavaScript y qué elementos de metadatos afectan la visibilidad, y revisar la salida renderizada en vivo, no solo los documentos fuente. Para un sitio de curso del tamaño de este, es posible que seas tú quien haga esa revisión. En proyectos más grandes, puede ser un equipo de personas especialistas en LQA o una persona del equipo de desarrollo trabajando junto a quien traduce.
-                        </p>
-                    </div>
-
                     <!-- LISTA DE VERIFICACIÓN LQA -->
                     <div class="content-section">
                         <h2 class="section-title">
                             <span class="section-icon">✅</span>
-                            Lista de Verificación de LQA
+                            Lista de verificación de aseguramiento de calidad
                         </h2>
 
                         <div class="checklist-intro-callout">
@@ -138,7 +124,7 @@
                         <div class="how-to-use">
                             <div class="how-to-use-icon">💡</div>
                             <div class="how-to-use-text">
-                                <strong>Revisa la página renderizada en vivo, no solo los archivos fuente.</strong> Muchos errores de LQA, como traducciones faltantes o diseños rotos, solo son visibles una vez que la página está ensamblada y cargada en el navegador. Ante cualquier duda, abre la página en el navegador y usa las herramientas de desarrollo (F12 en la mayoría de los navegadores) para inspeccionar lo que realmente se está mostrando.
+                                <strong>Revisa la página renderizada en vivo, no solo los archivos fuente.</strong> Muchos errores que se descubren durante el aseguramiento de calidad, como traducciones faltantes o diseños rotos, solo son visibles una vez que la página está ensamblada y cargada en el navegador. Ante cualquier duda, abre la página en el navegador y usa las herramientas de desarrollo (F12 en la mayoría de los navegadores) para inspeccionar lo que realmente se está mostrando.
                             </div>
                         </div>
 
@@ -147,7 +133,7 @@
                             <div class="proficiency-card">
                                 <div class="proficiency-header">
                                     <div class="proficiency-icon">🌐</div>
-                                    <h3 class="proficiency-title">Categoría 1 – ¿Se Tradujo Todo el Contenido?</h3>
+                                    <h3 class="proficiency-title">Categoría 1 – ¿Se tradujo todo el contenido?</h3>
                                 </div>
                                 <div class="proficiency-body">
                                     <p class="proficiency-description">
@@ -157,7 +143,7 @@
                                         <span class="web-loc-context-label">📁 Una nota sobre dónde vive el contenido</span>
                                         En un sitio bien estructurado, los elementos repetitivos como menús de navegación, encabezados y pies de página generalmente se generan dinámicamente desde archivos JSON o PO, en lugar de estar codificados directamente en cada página HTML. Esto es una buena práctica para el mantenimiento, pero significa que las cadenas sin traducir en esos archivos producirán silenciosamente contenido sin traducir en cada página donde aparezcan. Verifica siempre los archivos fuente además de la salida renderizada.
                                     </div>
-                                    <p class="indicators-label">Qué Verificar</p>
+                                    <p class="indicators-label">Qué verificar</p>
                                     <ul class="indicators-list">
                                         <li><strong>Título de la página y texto de la pestaña del navegador</strong> – La etiqueta <code>&lt;title&gt;</code> no aparece visible en la página, lo que hace que sea fácil olvidarla. Verifícala en el código fuente o en las herramientas de desarrollo.</li>
                                         <li><strong>Encabezados y pies de página</strong> – Incluyendo el nombre del sitio, el eslogan, las etiquetas de navegación, los enlaces a redes sociales y cualquier texto legal como avisos de derechos de autor o enlaces a políticas de privacidad.</li>
@@ -177,7 +163,7 @@
                             <div class="proficiency-card">
                                 <div class="proficiency-header">
                                     <div class="proficiency-icon">🔧</div>
-                                    <h3 class="proficiency-title">Categoría 2 – Integridad del Código</h3>
+                                    <h3 class="proficiency-title">Categoría 2 – Integridad del código</h3>
                                 </div>
                                 <div class="proficiency-body">
                                     <p class="proficiency-description">
@@ -187,7 +173,7 @@
                                         <span class="web-loc-context-label">⚠️ Cómo la traducción rompe el código</span>
                                         La fuente más común de errores de código en archivos localizados es una persona que modificó texto adyacente a una etiqueta o atributo, o que trabajó en una herramienta que no protegió correctamente los elementos no traducibles. Revisa siempre la página renderizada además del código fuente.
                                     </div>
-                                    <p class="indicators-label">Qué Verificar</p>
+                                    <p class="indicators-label">Qué verificar</p>
                                     <ul class="indicators-list">
                                         <li><strong>Codificación de caracteres</strong> – Confirma que <code>&lt;meta charset="UTF-8"&gt;</code> esté declarado y que ningún carácter especial (letras acentuadas, comillas tipográficas, guiones largos) se esté renderizando como símbolos ilegibles. Los problemas de codificación son especialmente comunes cuando los archivos pasan entre herramientas o sistemas operativos diferentes.</li>
                                         <li><strong>Errores HTML</strong> – Las etiquetas HTML rotas o malformadas se manifiestan como código visible en la página, o como contenido que falta o aparece mal posicionado. Usa las herramientas de desarrollo del navegador para verificar si hay errores de análisis.</li>
@@ -204,13 +190,13 @@
                             <div class="proficiency-card">
                                 <div class="proficiency-header">
                                     <div class="proficiency-icon">📐</div>
-                                    <h3 class="proficiency-title">Categoría 3 – Diseño y Formatos Regionales</h3>
+                                    <h3 class="proficiency-title">Categoría 3 – Diseño y formatos regionales</h3>
                                 </div>
                                 <div class="proficiency-body">
                                     <p class="proficiency-description">
                                         El texto traducido raramente ocupa el mismo espacio que el original. El español, por ejemplo, tiende a ser un 20–30% más largo que el inglés. La revisión del diseño confirma que el contenido traducido cabe en sus contenedores y que los formatos regionales como fechas y números corresponden a las convenciones del mercado de destino.
                                     </p>
-                                    <p class="indicators-label">Qué Verificar</p>
+                                    <p class="indicators-label">Qué verificar</p>
                                     <ul class="indicators-list">
                                         <li><strong>Expansión de texto en elementos de interfaz</strong> – Revisa botones, etiquetas de navegación, nombres de pestañas y cualquier elemento con ancho o altura fija. El texto traducido que desborda su contenedor, se trunca o hace un salto de línea inesperado es un fallo de diseño, no de traducción, pero se descubre durante el LQA.</li>
                                         <li><strong>Formatos de fecha, número y moneda</strong> – Confirma que las fechas, los números y los valores monetarios que aparecen en la página sigan las convenciones de la variante regional de destino. Para el español de México, esto implica el formato DD/MM/AAAA para fechas, punto como separador de miles y coma como separador decimal, lo opuesto a las convenciones del inglés americano.</li>
@@ -234,7 +220,7 @@
                                         <span class="web-loc-context-label">♿ Por qué importa más allá del cumplimiento normativo</span>
                                         Los fallos de accesibilidad en la versión localizada afectan precisamente a quienes más dependen de las señales de idioma correctas: las personas que usan lectores de pantalla, cuyo software se basa en el atributo <code>lang</code> para seleccionar la voz adecuada, y las personas que navegan con teclado usando texto de enlace descriptivo. Un sitio localizado que es menos accesible que la versión original ha reducido su audiencia.
                                     </div>
-                                    <p class="indicators-label">Qué Verificar</p>
+                                    <p class="indicators-label">Qué verificar</p>
                                     <ul class="indicators-list">
                                         <li><strong>Texto alternativo de imágenes</strong> – Confirma que los atributos <code>alt</code> hayan sido traducidos en todas las imágenes. El texto alternativo lo leen en voz alta los lectores de pantalla y también contribuye al SEO. No es visible en la página renderizada, lo que lo convierte en uno de los elementos de traducción que se omiten con más frecuencia.</li>
                                         <li><strong>Etiquetas y descripciones ARIA</strong> – Verifica que los atributos <code>aria-label</code>, <code>aria-describedby</code> y similares hayan sido traducidos. Las tecnologías de asistencia los usan para describir elementos interactivos, como botones, íconos y campos de formulario, que pueden no tener etiquetas de texto visibles.</li>
@@ -260,7 +246,7 @@
                                         <span class="web-loc-context-label">🌐 Visto en el Tema 5</span>
                                         Este curso cubrió los fundamentos del SEO, la investigación de palabras clave y la visibilidad en LLMs en el Tema 5. Los siguientes puntos aplican esos conceptos a la versión localizada del sitio.
                                     </div>
-                                    <p class="indicators-label">Qué Verificar</p>
+                                    <p class="indicators-label">Qué verificar</p>
                                     <ul class="indicators-list">
                                         <li><strong>Atributo de idioma</strong> – Confirma que el atributo <code>&lt;html lang="..."&gt;</code> corresponda al idioma de la página (por ejemplo, <code>lang="es"</code> para español, <code>lang="en"</code> para inglés). Esta es la señal más básica que los motores de búsqueda y las tecnologías de asistencia reciben sobre el idioma de la página.</li>
                                         <li><strong>Metatítulo y metadescripción</strong> – Abre las herramientas de desarrollo y confirma que las etiquetas <code>&lt;title&gt;</code> y <code>&lt;meta name="description"&gt;</code> hayan sido traducidas e incluyan palabras clave en el idioma de destino. Una metadescripción que quedó en el idioma de origen es uno de los errores de LQA más comunes y con más consecuencias.</li>
@@ -282,19 +268,19 @@
                     <div class="content-section">
                         <h2 class="section-title">
                             <span class="section-icon">📌</span>
-                            El LQA Como Hábito, No Como Entrega Final
+                            El aseguramiento de calidad como hábito, no solo antes de la entrega final
                         </h2>
                         <p class="intro-text">
-                            El LQA más efectivo ocurre a lo largo de todo el proyecto de localización, no solo al final. Detectar una cadena faltante en un archivo JSON antes de que se complete la traducción tiene un costo muy bajo. Detectarla después de que el sitio esté publicado cuando alguien captura la pantalla del menú en inglés dentro de una página en español y lo comparte en redes tiene un costo considerablemente mayor.
+                            El aseguramiento de calidad más efectivo ocurre a lo largo de todo el proyecto de localización, no solo al final. Detectar una cadena faltante en un archivo JSON antes de que se complete la traducción tiene un costo muy bajo. Detectarla después de que el sitio esté publicado cuando alguien captura la pantalla del menú en inglés dentro de una página en español y lo comparte en redes tiene un costo considerablemente mayor.
                         </p>
                         <p class="conclusion-text">
-                            Para un proyecto del tamaño con el que trabajarás en este curso, una sola revisión de esta lista antes de publicar cada página localizada es suficiente. Para proyectos más grandes, como un sitio de comercio electrónico completo o un producto SaaS multilingüe, el LQA se convierte en una etapa formal con personas revisoras dedicadas, seguimiento de incidencias y criterios de aceptación definidos. Los principios, sin embargo, son los mismos.
+                            Para un proyecto del tamaño con el que trabajarás en este curso, una sola revisión de esta lista antes de publicar cada página localizada es suficiente. Para proyectos más grandes, como un sitio de comercio electrónico completo o un producto SaaS multilingüe, el aseguramiento de calidad se convierte en una etapa formal con personas revisoras dedicadas, seguimiento de incidencias y criterios de aceptación definidos. Los principios, sin embargo, son los mismos.
                         </p>
 
                         <div class="info-box">
                             <div class="info-box-title">A Continuación: El Proyecto de Speedrun</div>
                             <div class="info-box-content">
-                                Ahora que ya revisaste en qué consiste el LQA y por qué importa, es hora de ponerlo en práctica. En el Proyecto de Speedrun, el enfoque estará en la integridad del contenido: asegurarte de que todo haya sido traducido. Tendrás acceso a un panel de integridad que puedes activar para resaltar directamente en la página las traducciones que faltan.
+                                Ahora que ya revisaste en qué consiste el aseguramiento de calidad y por qué importa, es hora de ponerlo en práctica. En el Proyecto de Speedrun, el enfoque estará en la integridad del contenido: asegurarte de que todo haya sido traducido. Tendrás acceso a un panel de integridad que puedes activar para resaltar directamente en la página las traducciones que faltan.
                             </div>
                         </div>
                     </div>

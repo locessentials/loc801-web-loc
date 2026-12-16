@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Una entrevista con Mohit Agarwal de ByondLabs sobre la construcción de sitios web multilingües, las mejores prácticas de localización y lo que les gustaría que las personas de idiomas supieran.">
-    <meta name="keywords" content="desarrollo web multilingüe, ingeniería de localización, entrevista desarrollador, mejores prácticas i18n, soporte RTL, localización web">
+    <meta name="keywords" content="desarrollo web multilingüe, ingeniería de localización, entrevista desarrollador, mejores prácticas i18n, soporte para el flujo de derecha a izquierda, localización web">
 
     <!-- Open Graph para redes sociales -->
     <meta property="og:title" content="Entrevista con Mohit Agarwal | Loc801">
@@ -81,9 +81,9 @@
                             Sobre nuestro invitado
                         </h2>
                         <div class="info-box">
-                            <div class="info-box-title">Mohit Agarwal, Programador independiente y cofundador de ByondLabs</div>
+                            <div class="info-box-title">Mohit Agarwal, programador independiente y cofundador de ByondLabs</div>
                             <div class="info-box-content">
-                                Mohit cuenta con más de 11 años de experiencia en ingeniería de producto, construyendo soluciones intuitivas y de alto rendimiento a gran escala. En Helpshift, diseñó SDKs (kits de desarrollo de software) para dispositivos móviles desplegados en más de 2,000 millones de dispositivos. En Fairmatic, desarrolló aplicaciones web y móviles avanzadas para la experiencia de quienes conducen y el análisis de riesgos. Se especializa en el diseño de experiencias de cliente escalables y fáciles de usar para plataformas móviles y web, y cofundó <a href="https://byondlabs.tech/about-us" target="_blank" rel="noopener noreferrer" class="inline-link">ByondLabs</a>, donde lidera la ingeniería orientada al cliente con enfoque en el desarrollo de software con IA como núcleo.
+                                Mohit cuenta con más de 11 años de experiencia en ingeniería de producto, construyendo soluciones intuitivas y de alto rendimiento a gran escala. En Helpshift, diseñó kits de desarrollo de software para dispositivos móviles desplegados en más de 2,000 millones de dispositivos. En Fairmatic, desarrolló aplicaciones web y móviles avanzadas para la experiencia de quienes conducen y el análisis de riesgos. Se especializa en el diseño de experiencias de cliente escalables y fáciles de usar para plataformas móviles y web, y cofundó <a href="https://byondlabs.tech/about-us" target="_blank" rel="noopener noreferrer" class="inline-link">ByondLabs</a>, donde lidera la ingeniería orientada al cliente con enfoque en el desarrollo de software con IA como núcleo.
                             </div>
                         </div>
                     </div>
@@ -109,7 +109,7 @@
                             <div class="info-box-content">
                                 <p>Muchas veces, las personas construyen experiencias pensando en un solo idioma y luego asumen que agregar traducciones será suficiente para que el producto funcione bien en otros contextos. Las traducciones suelen tratarse como una tarea final en lugar de una preocupación central, y no reciben la atención que merecen. El contenido se entrega a una agencia como una hoja de cálculo, con poca o ninguna información sobre cómo se usan las cadenas, en qué parte de la aplicación o el juego aparecen, o a qué flujo de la experiencia pertenecen. El resultado suele ser una traducción literal que técnicamente dice las palabras correctas, pero que no encaja de forma natural en el producto.</p>
                                 <p style="margin-top: 1rem;">Hemos intentado mejorar esto incluyendo algunas oraciones de contexto junto con el texto fuente, pero los resultados han sido variables. A veces la persona que traduce aprovecha bien ese contexto; otras veces, seguimos recibiendo algo genérico.</p>
-                                <p style="margin-top: 1rem;">El RTL (de derecha a izquierda) es otra área que frecuentemente se pasa por alto. Las interfaces se diseñan de izquierda a derecha, la navegación sigue convenciones del inglés, y a veces las instrucciones hacen referencia a una esquina de la pantalla que en RTL queda del lado opuesto. Eso es una localización incorrecta aunque el texto traducido en sí sea perfecto. El mismo problema aparece con imágenes e íconos que contienen texto embebido: muchos equipos de desarrollo no los localizan, lo que deja el producto solo parcialmente adaptado para ese idioma.</p>
+                                <p style="margin-top: 1rem;">El flujo de texto de derecha a izquierda es otra área que frecuentemente se pasa por alto. Las interfaces se diseñan de izquierda a derecha, la navegación sigue convenciones del inglés, y a veces las instrucciones hacen referencia a una esquina de la pantalla que en la versión de derecha a izquierda queda del lado opuesto. Eso es una localización incorrecta aunque el texto traducido en sí sea perfecto. El mismo problema aparece con imágenes e íconos que contienen texto embebido: muchos equipos de desarrollo no los localizan, lo que deja el producto solo parcialmente adaptado para ese idioma.</p>
                             </div>
                         </div>
 
@@ -125,10 +125,10 @@
                         <div class="info-box" style="margin-bottom: 2rem;">
                             <div class="info-box-title">¿Sigues algún framework en particular, como listas de verificación para el producto?</div>
                             <div class="info-box-content">
-                                <p>Android e iOS tienen soporte nativo excelente para la localización. Sus entornos de desarrollo –Android Studio y Xcode– ofrecen herramientas sólidas para gestionar traducciones, identificar lo que aún está pendiente, y manejar cosas como RTL y formas plurales. Las plataformas web tienen un soporte razonable para detectar el idioma de la persona usuaria, pero generalmente se necesitan bibliotecas adicionales para obtener el mismo rango de funcionalidades.</p>
+                                <p>Android e iOS tienen soporte nativo excelente para la localización. Sus entornos de desarrollo –Android Studio y Xcode– ofrecen herramientas sólidas para gestionar traducciones, identificar lo que aún está pendiente, y manejar elementos como el flujo de derecha a izquierda y formas plurales. Las plataformas web tienen un soporte razonable para detectar el idioma de la persona usuaria, pero generalmente se necesitan bibliotecas adicionales para obtener el mismo rango de funcionalidades.</p>
                                 <p style="margin-top: 1rem;">Además de eso, mantenemos una lista de verificación de producto y diseño para que la localización y la accesibilidad estén presentes a lo largo de todo el proceso, no solo al lanzamiento. Algunos ejemplos de lo que incluye:</p>
                                 <ul class="ul-step-list" style="margin-top: 1rem;">
-                                    <li>Los diseños deben entregarse tanto en versión (de izquierda a derecha) como RTL, para que los problemas de maquetación no obvios salgan a la luz desde temprano.</li>
+                                    <li>Los diseños deben entregarse tanto en la versión de izquierda a derecha como de derecha a izquierda, para que los problemas de maquetación no obvios salgan a la luz desde temprano.</li>
                                     <li>Debe enviarse una lista del nuevo contenido y los idiomas objetivo antes de que comience el trabajo, para que nada quede en el olvido ni se apresure al final.</li>
                                 </ul>
                             </div>
@@ -182,7 +182,7 @@
                                 <ul class="ul-step-list">
                                     <li><strong>El contexto lo es todo.</strong> Traducir cadenas de texto de forma aislada produce resultados técnicamente correctos pero contextualmente torpes. Siempre que sea posible, pide acceso al producto que estás localizando.</li>
                                     <li><strong>La localización es una preocupación de ingeniería, no solo de idioma.</strong> Las decisiones que se toman al inicio del desarrollo –cómo se almacenan las cadenas, cómo se estructuran las maquetas, cómo se manejan las imágenes– determinan lo que es posible en una versión localizada.</li>
-                                    <li><strong>El RTL y la expansión de texto son problemas reales.</strong> Incluso una traducción perfecta puede arruinar una experiencia de la persona usuaria si la interfaz no fue diseñada para acomodarla.</li>
+                                    <li><strong>El flujo de derecha a izquierda y la expansión de texto son problemas reales.</strong> Incluso una traducción perfecta puede arruinar una experiencia de la persona usuaria si la interfaz no fue diseñada para acomodarla.</li>
                                     <li><strong>Aboga por involucrarte desde temprano.</strong> Los mejores resultados de localización ocurren cuando las personas especialistas en idiomas forman parte de la conversación antes de que se escriban las cadenas, no después de que el producto sale al mercado.</li>
                                 </ul>
                             </div>
