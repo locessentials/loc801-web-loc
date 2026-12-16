@@ -515,23 +515,23 @@
       },
       {
         "number": 8,
-        "title": "CMS multilingüe y WordPress",
+        "title": "Sistemas de gestión de contenido multilingüe como WordPress",
         "pages": [
           {
             "label": "Tema 8 – Introducción",
             "url": "/t-8/tema-8-intro.html"
           },
           {
-            "label": "CMS y WordPress",
-            "url": "/t-8/cms-y-wordpress.html"
+            "label": "Gestión de contenido y WordPress",
+            "url": "/t-8/gestion-contenido-y-wordpress.html"
           },
           {
-            "label": "Cotización – Proyecto en un CMS",
-            "url": "/t-8/cotización-proyecto-cms.html"
+            "label": "Cotización – Sistema de gestión",
+            "url": "/t-8/cotización-sistema-gestión.html"
           },
           {
-            "label": "Ejemplo de cotización CMS",
-            "url": "/t-8/ejemplo-cotización-cms.html"
+            "label": "Ejemplo de cotización",
+            "url": "/t-8/ejemplo-cotización.html"
           },
           {
             "label": "Tema 8 – Conclusión",
@@ -586,7 +586,7 @@
             "url": "/t-10/diseño-visual.html"
           },
           {
-            "label": "Proyecto – Portafolio",
+            "label": "Proyecto final – Portafolio",
             "url": "/t-10/proyecto-portafolio.html"
           },
           {
