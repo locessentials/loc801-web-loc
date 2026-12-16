@@ -705,6 +705,18 @@ header {
     color: var(--dark-blue);
 }
 
+.inline-link-on-pink {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: var(--alabaster);
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.inline-link-on-pink:hover {
+    color: var(--dark-blue);
+}
+
 /* Instruction Steps */
 .instruction-steps {
     display: flex;
@@ -763,6 +775,7 @@ header {
 
 /* For ordered lists (numbers) - use with <ol> */
 .ol-step-list {
+    margin-top: .75rem;
     list-style: decimal;
     padding-left: 1.5rem;
     display: flex;
@@ -784,6 +797,7 @@ header {
 
 /* For unordered lists (bullets) - use with <ul> */
 .ul-step-list {
+    margin-top: .75rem;
     list-style: none;
     padding-left: 1.5rem;
     display: flex;

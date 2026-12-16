@@ -273,20 +273,20 @@ h2 {
                     <div class="content-section">
                         <h2 class="section-title">
                             <span class="section-icon">🚫</span>
-                            Qué NO traducir en CSS
+                            Qué dejar sin cambios en CSS
                         </h2>
                         <p class="intro-text">
-                            Al localizar proyectos web, es crucial saber qué elementos de CSS nunca deben traducirse. Cambiar estos romperá la estilización y funcionalidad del sitio web.
+                            Al localizar proyectos web, es importante distinguir entre la sintaxis de CSS que debe mantenerse tal cual y los identificadores que operan detrás de escena. Alterar la sintaxis de CSS o los valores de palabras clave romperá los estilos, mientras que los identificadores personalizados, como nombres de clases, IDs y nombres de archivos, pueden renombrarse en ocasiones para facilitar el trabajo de quienes desarrollan, aunque por lo general se dejan sin cambios durante la localización para evitar tener que actualizar referencias en tus archivos HTML, CSS, JS y demás archivos del repositorio.
                         </p>
 
                         <div class="resource-box">
-                            <h3 class="resource-title">Nunca traduzcas estos elementos de CSS</h3>
+                            <h3 class="resource-title">Elementos de CSS que conviene mantener tal cual durante la localización</h3>
                             <ul class="ul-step-list">
                                 <li><strong>Nombres de propiedades CSS:</strong> <code>color</code>, <code>font-size</code>, <code>background-color</code>, <code>margin</code>, etc. siempre permanecen en inglés</li>
                                 <li><strong>Valores de propiedades CSS (palabras clave):</strong> <code>bold</code>, <code>center</code>, <code>block</code>, <code>flex</code>, <code>red</code>, etc. permanecen en inglés</li>
-                                <li><strong>Nombres de clases:</strong> <code>class="highlight"</code>, <code>class="warning-box"</code>, <code>class="cta-button"</code> permanecen sin cambios</li>
-                                <li><strong>Nombres de IDs:</strong> <code>id="main-nav"</code>, <code>id="hero-section"</code>, <code>id="footer"</code> permanecen en inglés</li>
-                                <li><strong>Nombres de archivos CSS:</strong> <code>styles.css</code>, <code>main.css</code>, <code>responsive.css</code> no cambian</li>
+                                <li><strong>Nombres de clases:</strong> conviene dejar <code>class="highlight"</code>, <code>class="warning-box"</code>, <code>class="cta-button"</code> sin cambios, a menos que quieras refactorizarlos para los desarrolladores en todos los archivos vinculados</li>
+                                <li><strong>Nombres de IDs:</strong> <code>id="main-nav"</code>, <code>id="hero-section"</code>, <code>id="footer"</code> funcionan como referencias detrás de escena y normalmente se conservan tal cual para evitar referencias rotas</li>
+                                <li><strong>Nombres de archivos CSS:</strong> <code>styles.css</code>, <code>main.css</code>, <code>responsive.css</code> suelen quedar sin cambios para no afectar enlaces ni scripts de compilación</li>
                                 <li><strong>Medidas y unidades:</strong> <code>px</code>, <code>rem</code>, <code>%</code>, <code>vh</code> permanecen como están</li>
                             </ul>
                             

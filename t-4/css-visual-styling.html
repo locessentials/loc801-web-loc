@@ -81,7 +81,7 @@
                             What is CSS?
                         </h2>
                         <p class="intro-text">
-                            CSS (Cascading Style Sheets) is the language used to style and layout web pages. While HTML provides the structure and content, CSS controls how that content looks—colors, fonts, spacing, layout, and responsive design. Think of HTML as the body and CSS as the clothing and styling that makes the page visually distinct.
+                            CSS (Cascading Style Sheets) is the language used to style and layout web pages. While HTML provides the structure and content, CSS controls how that content looks, including colors, fonts, spacing, layout, and responsive design. Think of HTML as the body and CSS as the clothing and styling that makes the page visually distinct.
                         </p>
                         
                         <p class="regular-text">
@@ -270,23 +270,23 @@ h2 {
                     </div>
                     </div>
 
-                    <div class="content-section">
+<div class="content-section">
                         <h2 class="section-title">
                             <span class="section-icon">🚫</span>
-                            What NOT to Translate in CSS
+                            What to Leave Untouched in CSS
                         </h2>
                         <p class="intro-text">
-                            When localizing web projects, it's crucial to know what CSS elements should never be translated. Changing these will break the website's styling and functionality.
+                            When localizing web projects, it's important to distinguish between CSS syntax that must stay as-is and identifiers that operate behind the scenes. Altering CSS syntax or keyword values will break styling, while custom identifiers, such as class names, IDs, and file names, can occasionally be renamed to aid developers, though they are usually left unchanged during localization so you don't have to update references across your HTML, CSS, JS, and other repository files.
                         </p>
 
                         <div class="resource-box">
-                            <h3 class="resource-title">Never Translate These CSS Elements</h3>
+                            <h3 class="resource-title">CSS Elements to Keep As-Is During Localization</h3>
                             <ul class="ul-step-list">
                                 <li><strong>CSS property names:</strong> <code>color</code>, <code>font-size</code>, <code>background-color</code>, <code>margin</code>, etc. always stay in English</li>
                                 <li><strong>CSS property values (keywords):</strong> <code>bold</code>, <code>center</code>, <code>block</code>, <code>flex</code>, <code>red</code>, etc. remain in English</li>
-                                <li><strong>Class names:</strong> <code>class="highlight"</code>, <code>class="warning-box"</code>, <code>class="cta-button"</code> stay unchanged</li>
-                                <li><strong>ID names:</strong> <code>id="main-nav"</code>, <code>id="hero-section"</code>, <code>id="footer"</code> remain in English</li>
-                                <li><strong>CSS file names:</strong> <code>styles.css</code>, <code>main.css</code>, <code>responsive.css</code> don't change</li>
+                                <li><strong>Class names:</strong> <code>class="highlight"</code>, <code>class="warning-box"</code>, <code>class="cta-button"</code> are best left unchanged unless you want to refactor them for developers across all linked files</li>
+                                <li><strong>ID names:</strong> <code>id="main-nav"</code>, <code>id="hero-section"</code>, <code>id="footer"</code> act as behind-the-scenes hooks and are typically kept as-is to avoid broken references</li>
+                                <li><strong>CSS file names:</strong> <code>styles.css</code>, <code>main.css</code>, <code>responsive.css</code> usually stay unchanged so links and build scripts aren't disrupted</li>
                                 <li><strong>Measurements and units:</strong> <code>px</code>, <code>rem</code>, <code>%</code>, <code>vh</code> stay as-is</li>
                             </ul>
                             

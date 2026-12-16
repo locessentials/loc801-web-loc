@@ -541,7 +541,7 @@
       },
       {
         "number": 9,
-        "title": "Trabajar con desarrolladores y LQA",
+        "title": "Aseguramiento de calidad en localización",
         "pages": [
           {
             "label": "Tema 9 – Introducción",
@@ -552,7 +552,7 @@
             "url": "/t-9/entrevista-con-un-desarrollador.html"
           },
           {
-            "label": "Aseguramiento de calidad (LQA)",
+            "label": "Aseguramiento de calidad",
             "url": "/t-9/aseguramiento-de-calidad.html"
           },
           {
