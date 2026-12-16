@@ -85,7 +85,7 @@
                             JavaScript (JS) es el lenguaje de programación que da vida a los sitios web. Mientras que HTML proporciona la estructura y CSS maneja el estilo, JavaScript agrega <strong>interactividad y comportamiento dinámico</strong>. Cada vez que haces clic en un botón que abre un menú, envías un formulario o ves contenido actualizarse sin recargar la página, JavaScript está haciendo el trabajo detrás de escena.
                         </p>
                         <p class="conclusion-text">
-                            Para profesionales de localización, entender JavaScript es importante porque JS es la forma en que se carga dinámicamente en la página el contenido que depende de la interacción del usuario. Además, en compilaciones en las que las cadenas traducibles no se han externalizado correctamente, una gran cantidad de contenido que necesita traducirse–como mensajes de error, etiquetas de botones, retroalimentación de cuestionarios y contenido cargado dinámicamente–puede en realidad residir dentro de archivos JavaScript. Si solo traduces el HTML, pasarás por alto una parte significativa de lo que los usuarios realmente ven e interactúan.
+                            Para profesionales de localización, entender JavaScript es importante porque JS es la forma en que se carga dinámicamente en la página el contenido que depende de la interacción del usuario. Además, en compilaciones en las que las cadenas traducibles no se han externalizado correctamente, una gran cantidad de contenido que necesita traducirse, como mensajes de error, etiquetas de botones, retroalimentación de cuestionarios y contenido cargado dinámicamente, puede en realidad residir dentro de archivos JavaScript. Si solo traduces el HTML, pasarás por alto una parte significativa de lo que los usuarios realmente ven e interactúan.
                         </p>
 
                         <div class="info-box">
@@ -190,7 +190,7 @@
                             <div class="tip-box-content">
                                 <strong>La refactorización</strong> significa reestructurar el código existente para mejorar su organización sin cambiar lo que hace. La página web sigue viéndose y comportándose exactamente igual, pero el código subyacente es más limpio y fácil de mantener.
                                 <br><br>
-                                La refactorización es una de las grandes ventajas de trabajar con código. Puedes comenzar un proyecto con una base sólida, y luego construir sobre ella a medida que tus necesidades evolucionan. La página web de terminología comenzó como un proyecto bilingüe sencillo. Ahora la estamos refactorizando para seguir la mejor práctica de cadenas externalizadas–facilitando agregar nuevos idiomas, actualizar contenido y colaborar con traductores que quizás no se sientan cómodes editando archivos de código directamente.
+                                La refactorización es una de las grandes ventajas de trabajar con código. Puedes comenzar un proyecto con una base sólida, y luego construir sobre ella a medida que tus necesidades evolucionan. La página web de terminología comenzó como un proyecto bilingüe sencillo. Ahora la estamos refactorizando para seguir la mejor práctica de cadenas externalizadas, facilitando agregar nuevos idiomas, actualizar contenido y colaborar con traductores que quizás no se sientan cómodes editando archivos de código directamente.
                             </div>
                         </div>
                     </div>
@@ -202,7 +202,7 @@
                             El Problema: Cadenas incrustadas
                         </h2>
                         <p class="intro-text">
-                            ¿Recuerdas el archivo <code>terminology-quiz_en-US.js</code> del proyecto original de la página web de terminología? En ese archivo, todas las cadenas traducibles–preguntas del cuestionario, mensajes de retroalimentación, respuestas correctas e incorrectas–estaban incrustadas directamente en el código JavaScript.
+                            ¿Recuerdas el archivo <code>terminology-quiz_en-US.js</code> del proyecto original de la página web de terminología? En ese archivo, todas las cadenas traducibles, incluyendo las preguntas del cuestionario, los mensajes de retroalimentación y las respuestas correctas e incorrectas, estaban incrustadas directamente en el código JavaScript.
                         </p>
 
                         <h3 style="color: var(--dark-blue); margin: 2rem 0 1rem 0; font-size: 1.25rem;">Enfoque original: Cadenas dentro de JavaScript</h3>
@@ -261,7 +261,7 @@ q2: {
                             La Solución: Cadenas externalizadas en JSON
                         </h2>
                         <p class="intro-text">
-                            En la versión refactorizada, las cadenas traducibles se han movido fuera del archivo JavaScript y hacia archivos JSON separados–uno para cada idioma. El archivo JavaScript ahora contiene solo la lógica de la aplicación que quien traduce no necesita tocar y carga dinámicamente el archivo JSON apropiado según el idioma seleccionado por el usuario.
+                            En la versión refactorizada, las cadenas traducibles se han movido fuera del archivo JavaScript y hacia archivos JSON separados, uno para cada idioma. El archivo JavaScript ahora contiene solo la lógica de la aplicación que quien traduce no necesita tocar y carga dinámicamente el archivo JSON apropiado según el idioma seleccionado por el usuario.
                         </p>
 
                         <h3 style="color: var(--dark-blue); margin: 2rem 0 1rem 0; font-size: 1.25rem;">Enfoque refactorizado: Archivos de datos JSON + lógica compartida</h3>

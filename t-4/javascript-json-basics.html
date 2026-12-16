@@ -85,7 +85,7 @@
                             JavaScript (JS) is the programming language that brings websites to life. While HTML provides structure and CSS handles styling, JavaScript adds <strong>interactivity and dynamic behavior</strong>. Every time you click a button that opens a menu, submit a form, or see content update without a page reload, JavaScript is doing the work behind the scenes.
                         </p>
                         <p class="conclusion-text">
-                            For localization professionals, understanding JavaScript matters because JS is how content that depends on user interaction is loaded dynamically on the page. Plus, in builds in which translatable strings haven't been properly externalized, a great deal of content that needs to be translated–such as error messages, button labels, quiz feedback, and dynamically loaded content–may actually live inside JavaScript files. If you only translate the HTML, you'll miss a significant portion of what users actually see and interact with.
+                            For localization professionals, understanding JavaScript matters because JS is how content that depends on user interaction is loaded dynamically on the page. Plus, in builds in which translatable strings haven't been properly externalized, a great deal of content that needs to be translated, such as error messages, button labels, quiz feedback, and dynamically loaded content, may actually live inside JavaScript files. If you only translate the HTML, you'll miss a significant portion of what users actually see and interact with.
                         </p>
 
                         <div class="info-box">
@@ -127,7 +127,7 @@
 
                         <h3 style="color: var(--dark-blue); margin: 2rem 0 1rem 0; font-size: 1.25rem;">A Simple JSON Example</h3>
                         <p class="regular-text" style="margin-bottom: 1.5rem;">
-                            Here's what a JSON file storing translatable content might look like. Notice how keys stay the same across languages while only the values change–this is the foundation of JSON-based localization. Also notice how each opening bracket must have an associated closing bracket.
+                            Here's what a JSON file storing translatable content might look like. Notice how keys stay the same across languages while only the values change. This is the foundation of JSON-based localization. Also notice how each opening bracket must have an associated closing bracket.
                         </p>
 
                         <div class="code-example-wrapper">
@@ -190,7 +190,7 @@
                             <div class="tip-box-content">
                                 <strong>Refactoring</strong> means restructuring existing code to improve its organization without changing what it does. The webpage still looks and behaves exactly the same, but the underlying code is cleaner and easier to maintain.
                                 <br><br>
-                                Refactoring is one of the great advantages of working with code. You can start a project with a solid foundation, and then build upon it as your needs evolve. The Terminology Webpage started as a straightforward bilingual project. Now we're refactoring it to follow the best practice of externalized strings–making it easier to add new languages, update content, and collaborate with translators who may not be comfortable editing code files directly.
+                                Refactoring is one of the great advantages of working with code. You can start a project with a solid foundation, and then build upon it as your needs evolve. The Terminology Webpage started as a straightforward bilingual project. Now we're refactoring it to follow the best practice of externalized strings, making it easier to add new languages, update content, and collaborate with translators who may not be comfortable editing code files directly.
                             </div>
                         </div>
                     </div>
@@ -202,7 +202,7 @@
                             The Problem: Embedded Strings
                         </h2>
                         <p class="intro-text">
-                            Remember the <code>terminology-quiz_en-US.js</code> file from the original Terminology Webpage project? In that file, all of the translatable strings–quiz questions, feedback messages, correct and incorrect responses–were embedded directly in the JavaScript code.
+                            Remember the <code>terminology-quiz_en-US.js</code> file from the original Terminology Webpage project? In that file, all of the translatable strings including quiz questions, feedback messages, and correct and incorrect responses were embedded directly in the JavaScript code.
                         </p>
 
                         <h3 style="color: var(--dark-blue); margin: 2rem 0 1rem 0; font-size: 1.25rem;">Original Approach: Strings Inside JavaScript</h3>
@@ -261,7 +261,7 @@ q2: {
                             The Solution: Externalized Strings in JSON
                         </h2>
                         <p class="intro-text">
-                            In the refactored version, the translatable strings have been moved out of the JavaScript file and into separate JSON files–one for each language. The JavaScript file now contains only the application logic that the translator does not need to touch and dynamically loads the appropriate JSON file based on the user's selected language.
+                            In the refactored version, the translatable strings have been moved out of the JavaScript file and into separate JSON files, one for each language. The JavaScript file now contains only the application logic that the translator does not need to touch and dynamically loads the appropriate JSON file based on the user's selected language.
                         </p>
 
                         <h3 style="color: var(--dark-blue); margin: 2rem 0 1rem 0; font-size: 1.25rem;">Refactored Approach: JSON Data Files + Shared Logic</h3>
@@ -366,14 +366,14 @@ function checkAnswer(questionId, selectedAnswer) {
                         <div class="resource-box">
                             <h3 class="resource-title">See the Changes in Detail</h3>
                             <p class="resource-content">
-                                Observe exactly what changed between the original and refactored versions in <a href="https://github.com/locessentials/loc801-term-webpage-refactored/commit/f2ca340e3ed5ba7ff5c6ae0dfb6f19c442a8b959" target="_blank" rel="noopener noreferrer" class="inline-link">Commit f2ca340</a>. This commit view highlights every addition, deletion, and modification–making it a valuable exercise in understanding how refactoring works in practice.
+                                Observe exactly what changed between the original and refactored versions in <a href="https://github.com/locessentials/loc801-term-webpage-refactored/commit/f2ca340e3ed5ba7ff5c6ae0dfb6f19c442a8b959" target="_blank" rel="noopener noreferrer" class="inline-link">Commit f2ca340</a>. This commit view highlights every addition, deletion, and modification, making it a valuable exercise in understanding how refactoring works in practice.
                             </p>
                         </div>
 
                         <div class="tip-box">
                             <div class="tip-box-title">💡 What's New in the Refactored Repo</div>
                             <div class="tip-box-content">
-                                In the updated repository, you'll also find a new English page for the "Getting Started with Terminology Management" article that was linked in the original version. This additional page was added in response to a request to localize that content as part of the project–a realistic scenario you'll encounter in professional localization work, where project scope evolves over time.
+                                In the updated repository, you'll also find a new English page for the "Getting Started with Terminology Management" article that was linked in the original version. This additional page was added in response to a request to localize that content as part of the project, a realistic scenario you'll encounter in professional localization work, where project scope evolves over time.
                             </div>
                         </div>
                     </div>
