@@ -190,7 +190,7 @@
       },
       {
         "number": 7,
-        "title": "Translation Technology Options",
+        "title": "Computer-Assisted Translation - Technology Options",
         "pages": [
           {
             "label": "Topic 7 Primer",
@@ -216,7 +216,7 @@
       },
       {
         "number": 8,
-        "title": "Multilingual CMS & WordPress",
+        "title": "Multilingual CMS and WordPress",
         "pages": [
           {
             "label": "Topic 8 Primer",
@@ -242,7 +242,7 @@
       },
       {
         "number": 9,
-        "title": "Working with Developers & LQA",
+        "title": "Localization Quality Assurance",
         "pages": [
           {
             "label": "Topic 9 Primer",
@@ -272,7 +272,7 @@
       },
       {
         "number": 10,
-        "title": "Conclusions & Project Showcase",
+        "title": "Conclusions and Project Showcase",
         "pages": [
           {
             "label": "Topic 10 Primer",
